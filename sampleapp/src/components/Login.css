@@ -1,0 +1,15 @@
+.login-form{
+    border: 3px solid white;
+    color:black;
+    padding: 20px;
+    border-radius: 5px;
+    background-color:bisque;
+    margin: 700px;
+}
+.font-group {
+    color:#131111
+}
+.login-form h2{
+    text-align: center;
+    color:black;
+}
